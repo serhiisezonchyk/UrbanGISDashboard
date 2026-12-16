@@ -1,0 +1,6 @@
+// Run in this folder: omc run_urban_gis.mos
+loadModel(Modelica);
+loadFile("UrbanGISDashboard.mo");
+checkModel(UrbanGISDashboard.Dashboard);
+simulate(UrbanGISDashboard.Dashboard, startTime=0, stopTime=180, numberOfIntervals=720, outputFormat="csv");
+getErrorString();
